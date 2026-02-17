@@ -1,0 +1,27 @@
+## Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+
+## Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+## Environnement
+.env
+.env.*
+
+## Divers
+*.tmp
+*.bak
+
